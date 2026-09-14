@@ -77,7 +77,7 @@
   solSys.boot = {
     bootloader = "grub";
     grubTheme = ../../components/grub-themes/virtuaverse;
-    kernelBuild = "cachyos";
+    kernelBuild = "zen";
     kernelParams = [
       "mem_sleep_default=deep"
       "i915.enable_psr=0"

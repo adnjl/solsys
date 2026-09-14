@@ -28,7 +28,7 @@ in
         "default"
         "latest"
         "zen"
-        "cachyos"
+        # "cachyos"
       ];
       default = "default";
     };
@@ -87,8 +87,8 @@ in
             pkgs.linuxPackages_latest
           else if cfg.kernelBuild == "zen" then
             pkgs.linuxPackages_zen
-          else if cfg.kernelBuild == "cachyos" then
-            pkgs.linuxPackages_cachyos-gcc
+          # else if cfg.kernelBuild == "cachyos" then
+          #   pkgs.linuxPackages_cachyos-gcc
           else
             pkgs.linuxPackages;
 

@@ -18,6 +18,7 @@ in
       inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
       logisim-evolution
       gimp
+      libreoffice
 
       # wayland desktop utils
       wl-clipboard
@@ -46,7 +47,7 @@ in
       pciutils
       usbutils
       gpu-screen-recorder
-      winboat
+      # winboat
 
       (pkgs.writeShellScriptBin "volume-control" ''
         step=0.01

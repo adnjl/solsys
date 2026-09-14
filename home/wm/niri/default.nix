@@ -22,7 +22,7 @@ let
   wallpaperInit = pkgs.writeShellScriptBin "wallpaper-init" ''
     sleep 1
     IMG=$(grep "^wallpaper" ~/.config/waypaper/config.ini | cut -d= -f2 | xargs)
-    swaybg -i "$IMG" &
+    swaybg -i "$IMG" -m fill
     awww img "$IMG"
   '';
 in
@@ -42,7 +42,7 @@ in
         touchpad = {
           tap = true;
           natural-scroll = false;
-          accel-speed = 1.0;
+          accel-speed = 0.75;
           accel-profile = "adaptive";
         };
         mouse = {
@@ -127,8 +127,8 @@ in
           "Super+Return".action.do-screen-transition = { };
           "Super+Shift+C".action.center-column = { };
 
-          "Super+H".action.focus-column-left = { };
-          "Super+L".action.focus-column-right = { };
+          "Super+H".action.focus-column-left-or-last = { };
+          "Super+L".action.focus-column-right-or-first = { };
           "Super+J".action.focus-window-down = { };
           "Super+K".action.focus-window-up = { };
 
