@@ -99,7 +99,7 @@ in
     programs.dconf.enable = true;
     security.polkit.enable = true;
     services.power-profiles-daemon.enable = lib.mkDefault false;
-    services.dbus.packages = [ pkgs.gcr ];
+    # services.dbus.packages = [ pkgs.gcr ];
     services.geoclue2.enable = true;
   };
 }

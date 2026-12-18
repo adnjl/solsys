@@ -23,7 +23,7 @@
   solSys.boot = {
     bootloader = "grub";
     grubTheme = ../../components/grub-themes/virtuaverse;
-    kernelBuild = "cachyos";
+    kernelBuild = "zen";
     luksDevices = [
       {
         uuid = "614153e3-61be-43f4-b833-d19e3d83db0a";
@@ -84,7 +84,14 @@
     fonts.monospace = "CaskaydiaCove Nerd Font";
   };
 
-  solSys.users.gsr = true;
+  solSys.users = {
+    gsr = true;
+    extraGroups = [
+      "networkmanager"
+      "wheel"
+      "dialout"
+    ];
+  };
 
   system.stateVersion = "25.05";
 

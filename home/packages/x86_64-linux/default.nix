@@ -49,6 +49,12 @@ in
       gpu-screen-recorder
       # winboat
 
+      # dev
+      platformio
+      esptool
+      clang-tools
+      python3
+
       (pkgs.writeShellScriptBin "volume-control" ''
         step=0.01
         case "$1" in
